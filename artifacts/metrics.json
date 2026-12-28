@@ -1,0 +1,117 @@
+{
+  "dataset": "IBM Telco Customer Churn example dataset",
+  "rows": 7043,
+  "churn_rate": 0.2654,
+  "split": {
+    "fit": 4507,
+    "validation": 1127,
+    "test": 1409
+  },
+  "models": {
+    "logistic": {
+      "cv_roc_auc": 0.8443,
+      "cv_f1_at_0_5": 0.628,
+      "validation_threshold": 0.62,
+      "holdout": {
+        "roc_auc": 0.8408,
+        "f1": 0.615,
+        "precision": 0.5548,
+        "recall": 0.6898,
+        "confusion_matrix": [
+          [
+            828,
+            207
+          ],
+          [
+            116,
+            258
+          ]
+        ]
+      }
+    },
+    "xgboost": {
+      "cv_roc_auc": 0.844,
+      "cv_f1_at_0_5": 0.6302,
+      "validation_threshold": 0.62,
+      "holdout": {
+        "roc_auc": 0.8423,
+        "f1": 0.6176,
+        "precision": 0.5626,
+        "recall": 0.6845,
+        "confusion_matrix": [
+          [
+            836,
+            199
+          ],
+          [
+            118,
+            256
+          ]
+        ]
+      }
+    }
+  },
+  "global_shap": [
+    {
+      "feature": "Contract_Month-to-month",
+      "mean_abs_shap": 0.69942
+    },
+    {
+      "feature": "tenure",
+      "mean_abs_shap": 0.42508
+    },
+    {
+      "feature": "OnlineSecurity_No",
+      "mean_abs_shap": 0.22938
+    },
+    {
+      "feature": "MonthlyCharges",
+      "mean_abs_shap": 0.22704
+    },
+    {
+      "feature": "InternetService_Fiber optic",
+      "mean_abs_shap": 0.21499
+    },
+    {
+      "feature": "TechSupport_No",
+      "mean_abs_shap": 0.18812
+    },
+    {
+      "feature": "TotalCharges",
+      "mean_abs_shap": 0.15136
+    },
+    {
+      "feature": "PaymentMethod_Electronic check",
+      "mean_abs_shap": 0.14569
+    },
+    {
+      "feature": "Contract_Two year",
+      "mean_abs_shap": 0.14043
+    },
+    {
+      "feature": "MultipleLines_No",
+      "mean_abs_shap": 0.12209
+    },
+    {
+      "feature": "PaperlessBilling_No",
+      "mean_abs_shap": 0.07919
+    },
+    {
+      "feature": "StreamingMovies_Yes",
+      "mean_abs_shap": 0.07647
+    },
+    {
+      "feature": "Contract_One year",
+      "mean_abs_shap": 0.0739
+    },
+    {
+      "feature": "OnlineBackup_No",
+      "mean_abs_shap": 0.05929
+    },
+    {
+      "feature": "StreamingTV_Yes",
+      "mean_abs_shap": 0.0504
+    }
+  ],
+  "deployed_model": "xgboost"
+}
